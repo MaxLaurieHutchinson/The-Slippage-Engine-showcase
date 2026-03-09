@@ -1,0 +1,47 @@
+{
+  "agents": 30,
+  "cycle_limit": 10,
+  "cycles_executed": 10,
+  "data_checksum_sha256": "c723de4c8838037df4e893fb43e9990a83208374c537f7a82db1187815af56b1",
+  "data_source": "synthetic",
+  "decision_opportunities": 300,
+  "git_hash": "94ffd5ff3e6d7d8308a997f1213dd3d67a097215",
+  "governance_enabled": false,
+  "log_path": "./run.log",
+  "max_concurrent_api_calls": 50,
+  "plot_error": null,
+  "plot_mode": "best-effort",
+  "plot_path": "./slippage_plot.png",
+  "plot_status": "SUCCESS",
+  "prompt_provenance": "Task 11: Heterogeneous Cognitive Ingress & Key Pooling",
+  "results_logged": 156,
+  "run_id": "20260308-001045-819649-GMT-task11-3g-10a-10t-s42-a30",
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "telemetry_path": "./telemetry.jsonl",
+  "timeout_count": 144,
+  "timeout_sec": 3.5,
+  "timestamp_utc": "2026-03-08T00:10:45.819218+00:00",
+  "topology": {
+    "groups": [
+      {
+        "api_keys": [],
+        "backend": "mock",
+        "count": 10,
+        "model": "mock-v1"
+      },
+      {
+        "api_keys": [],
+        "backend": "mock",
+        "count": 10,
+        "model": "mock-v1"
+      },
+      {
+        "api_keys": [],
+        "backend": "mock",
+        "count": 10,
+        "model": "mock-v1"
+      }
+    ]
+  }
+}
